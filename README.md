@@ -1,2 +1,2 @@
 # python-learning-portfolio
-old code
+My Python and Java programming journey, university exercises and independent projects.
